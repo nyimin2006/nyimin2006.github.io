@@ -200,6 +200,10 @@
     return /^https?:/i.test(url || "");
   }
 
+  function isMobileDevice() {
+    return /Android|iPhone|iPad|iPod|IEMobile|Opera Mini/i.test(navigator.userAgent || "");
+  }
+
   function attachCopyHandler(triggerEl, iconEl, value, restIcon) {
     var resetTimer = null;
     triggerEl.addEventListener("click", function () {
@@ -228,13 +232,14 @@
       card.style.setProperty("--accent", item.accent);
     }
 
-    var hasUrl = Boolean(item.url);
+    var resolvedUrl = !isMobileDevice() && item.desktopUrl ? item.desktopUrl : item.url || "";
+    var hasUrl = Boolean(resolvedUrl);
     var main = document.createElement(hasUrl ? "a" : "button");
     main.className = hasUrl ? "link-card__main" : "link-card__main link-card__main--button";
 
     if (hasUrl) {
-      main.href = item.url;
-      if (isWebUrl(item.url)) {
+      main.href = resolvedUrl;
+      if (isWebUrl(resolvedUrl)) {
         main.target = "_blank";
         main.rel = "noopener noreferrer";
       }

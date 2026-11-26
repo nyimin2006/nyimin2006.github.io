@@ -54,6 +54,7 @@ window.LINKTREE_CONFIG = {
       label: "Gmail",
       subtitle: "nyiminhtetnyi@gmail.com",
       url: "mailto:nyiminhtetnyi@gmail.com",
+      desktopUrl: "https://mail.google.com/mail/?view=cm&fs=1&to=nyiminhtetnyi@gmail.com",
       copyValue: "nyiminhtetnyi@gmail.com",
       accent: "#EA4335",
     },

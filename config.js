@@ -84,5 +84,4 @@ window.LINKTREE_CONFIG = {
       accent: "#22C55E",
     },
   ],
-  footerText: "Personal Links",
 };

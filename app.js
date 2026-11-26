@@ -351,12 +351,6 @@
     }
   }
 
-  function renderFooter(footerText) {
-    var footerEl = document.getElementById("footer");
-    if (!footerEl) return;
-    footerEl.textContent = footerText || "";
-  }
-
   function init() {
     var config = window.LINKTREE_CONFIG || {};
     var profile = config.profile || {};
@@ -372,8 +366,6 @@
       phoneSection.hidden = phones.length === 0;
     }
     renderCardList("phones-list", phones, links.length);
-
-    renderFooter(config.footerText);
   }
 
   if (document.readyState === "loading") {

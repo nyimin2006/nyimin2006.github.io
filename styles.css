@@ -412,14 +412,6 @@ body {
   font-family: var(--font-mono);
 }
 
-/* Footer */
-.footer {
-  margin-top: 32px;
-  text-align: center;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-}
-
 .noscript-notice {
   margin: 16px 0;
   padding: 14px 16px;
